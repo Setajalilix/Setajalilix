@@ -1,37 +1,49 @@
-## About me
-
-```php
-const SETAYESH = [
-        "pronouns" => "she",
-        "code" => ["PHP", "HTML", "CSS", "JavaScript"],
-        "tools" => ["Laravel", "TailwindCSS", "Postman", "MySQL"],
-        ];
-```
-## Tools 
 <div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/laravel.png" alt="Laravel" title="Laravel"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/phpstorm.png" alt="PhpStorm" title="PhpStorm"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/visual_studio_code.png" alt="Visual Studio Code" title="Visual Studio Code"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/html.png" alt="HTML" title="HTML"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/tailwind_css.png" alt="Tailwind CSS" title="Tailwind CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/figma.png" alt="Figma" title="Figma"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" alt="Git" title="Git"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/github.png" alt="GitHub" title="GitHub"/></code>
-</div>
-<!--
-**Setajalilix/Setajalilix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# SETAYESH
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```txt
+backend developer
+C# • PHP • phyton
+```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=3000&color=777777&center=true&vCenter=true&width=435&lines=building+useful+web+applications;clean+code+%E2%80%A2+calm+design;backend-focused+developer" /> </div> <br>
+現在 — now
+``` php
+final class Setayesh
+{
+    public function code(): array
+    {
+        return [
+            "used" => ["PHP", "Laravel", ".NET"],
+            "tools" => ["Git", "GitHub", "Postman", "Figma", "VSCode", "PhpStorm"]
+        ];
+    }
+
+    public function buildingNow(): array
+    {
+        return [
+            "team management systems",
+            "real estate dashboard",
+            "membership application"
+        ];
+    }
+
+    public function philosophy(): string
+    {
+        return 'simple > complex';
+    }
+}
+```
+<br>
+技術 — tech stack
+<div align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,tailwind,git,github,vscode,figma,postman&perline=6" /> </div> <br>
+github
+<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999&icon_color=aaaaaa&rank_icon=github" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999" /> </div> <br>
+activity
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=setajalilix&bg_color=00000000&color=777777&line=aaaaaa&point=ffffff&hide_border=true&area=true" /> </div> <br>
+
+<br> <div align="center">
+静かなコード、強いシステム。
+
+quiet code, strong systems.
+</div> 
