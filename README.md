@@ -36,7 +36,7 @@ final class Setayesh
 ```
 <br>
 技術 — tech stack
-<div align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,C#,.NET,sqlserver,python,blade,mysql,tailwind,git,github,vscode,figma,postman&perline=6" /> </div> <br>
+<div align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,python,kotlin,mysql,docker,git,github,vscode,phpstorm,visualstudio,figma,postman,notion,linux,discord&perline=6" /> </div> <br>
 github
 <div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=setajalilix&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999&icon_color=aaaaaa&rank_icon=github" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=setajalilix&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999" /> </div> <br>
 activity
