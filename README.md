@@ -14,7 +14,7 @@ final class Setayesh
     public function code(): array
     {
         return [
-            "used" => ["PHP", "Laravel", ".NET"],
+            "used" => ["Laravel", ".NET"],
             "tools" => ["Git", "GitHub", "Postman", "Figma", "VSCode", "PhpStorm"]
         ];
     }
@@ -36,9 +36,9 @@ final class Setayesh
 ```
 <br>
 技術 — tech stack
-<div align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,tailwind,git,github,vscode,figma,postman&perline=6" /> </div> <br>
+<div align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,C#,.NET,sqlserver,python,blade,mysql,tailwind,git,github,vscode,figma,postman&perline=6" /> </div> <br>
 github
-<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999&icon_color=aaaaaa&rank_icon=github" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999" /> </div> <br>
+<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=setajalilix&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999&icon_color=aaaaaa&rank_icon=github" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=setajalilix&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999" /> </div> <br>
 activity
 <div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=setajalilix&bg_color=00000000&color=777777&line=aaaaaa&point=ffffff&hide_border=true&area=true" /> </div> <br>
 
