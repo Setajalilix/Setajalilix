@@ -42,8 +42,6 @@ I use AI coding tools to support my development workflow, explore solutions, and
   <img height="40" alt="Claude" src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_AI_symbol.svg" />
   &nbsp;&nbsp;
   <img height="40" alt="Cursor" src="https://cdn.simpleicons.org/cursor" />
-  &nbsp;&nbsp;
-  <img height="40" alt="Grok" src="https://commons.wikimedia.org/wiki/Special:FilePath/Grok_logo_without_text.svg" />
 </p>
 
 <h3>Tools</h3>
