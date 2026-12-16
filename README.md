@@ -2,48 +2,46 @@
 
 # SETAYESH
 
-```txt
-backend developer
-C# • PHP • phyton
-```
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=3000&color=777777&center=true&vCenter=true&width=435&lines=building+useful+web+applications;clean+code+%E2%80%A2+calm+design;backend-focused+developer" /> </div> <br>
-現在 — now
-``` php
-final class Setayesh
-{
-    public function code(): array
-    {
-        return [
-            "used" => ["Laravel", ".NET"],
-            "tools" => ["Git", "GitHub", "Postman", "Figma", "VSCode", "PhpStorm"]
-        ];
-    }
+**Backend Developer**
 
-    public function buildingNow(): array
-    {
-        return [
-            "team management systems",
-            "real estate dashboard",
-            "membership application"
-        ];
-    }
+PHP · Laravel · MySQL
 
-    public function philosophy(): string
-    {
-        return 'simple > complex';
-    }
-}
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=3000&color=777777&center=true&vCenter=true&width=435&lines=building+backend+applications;maintainable+code+%E2%80%A2+clear+architecture;simple+%3E+complex" />
+
+</div>
+
+---
+
+### About
+
+I build backend applications with PHP and Laravel, working with MySQL to design and manage application data.
+
+I care about maintainable code, clear structure, and building software that solves practical problems.
+
+### Core Stack
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&perline=3" />
+</div>
+
+### Tools
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,phpstorm,figma&perline=6" />
+</div>
+
+### GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=setajalilix&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999&icon_color=aaaaaa&rank_icon=github" />
+</div>
+
 <br>
-技術 — tech stack
-<div align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,python,kotlin,mysql,docker,git,github,vscode,phpstorm,visualstudio,figma,postman,notion,linux,discord&perline=6" /> </div> <br>
-github
-<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=setajalilix&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999&icon_color=aaaaaa&rank_icon=github" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=setajalilix&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=999999" /> </div> <br>
-activity
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=setajalilix&bg_color=00000000&color=777777&line=aaaaaa&point=ffffff&hide_border=true&area=true" /> </div> <br>
 
-<br> <div align="center">
+<div align="center">
+
 静かなコード、強いシステム。
 
-quiet code, strong systems.
-</div> 
+*quiet code, strong systems.*
+
+</div>
